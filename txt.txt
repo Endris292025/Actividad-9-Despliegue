@@ -1,0 +1,10 @@
+ingresar los datos a la cmd de baken
+ docker run -p 3000:3000 -e DB_USER=postgres -e DB_HOST=host.docker.internal -e DB_DATABASE=inventario_db -e DB_PASSWORD=093937196 -e DB_PORT=5432 inventario-backend-app
+
+ingreso en cmd de froken
+
+docker run -p 80:80 inventario-frontend-app
+
+ingreso del correo administrador 
+espinales@gmail.com
+clave 12345
